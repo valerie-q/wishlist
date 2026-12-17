@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Wishlist</title>
+<meta property="og:title" content="Wishlist">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
+
+<script>
+
+const TITLE = "Wishlist";
+const INTRO = "Подарункові сертифікати в книжковий вітаються";
+
+const GIFTS = [
+{
+    title: "Набір для приготування матчі",
+    link: "https://rozetka.com.ua/ua/641012642/p641012642/?gad_source=1&gad_campaignid=22996708220&gbraid=0AAAAAD6tbgbDjFY04wQqYAqbS0DJhxB_f&gclid=Cj0KCQiAionZBhDdARIsAF_NKo0mR2RrsDmZKHN3UAeJK8SdAm7o2OReD50dxHGb81OG39f1Xht_fHsaAmdtEALw_wcB",
+    img: "matcha1.png"
+  },
+  {
+    title: "Хаен",
+    img: "https://www.arfa.in.ua/image/catalog/8natasha/de6682408a31268c.jpg"
+  },
+  {
+    title: "Розвідка. Анонімності не існує",
+    img: "https://sens.in.ua/content/images/48/480x298l50nn0/rozvidka-anonimnosti-ne-isnuie.-artem-starosiek-serhii-beskrestnov-hil-varfolomieiev-26353052166168.jpg"
+  },
+  {
+    title: "Червонило",
+    img: "https://ouroborosbooks.com.ua/storage/557/conversions/41-image-rl1dgd-full-webp.webp?v=1793138587"
+  },
+  {
+    title: "Голодний камінь",
+    note: "Вона в передзамовленні",
+    img: "https://ouroborosbooks.com.ua/storage/617/holodnyi-kamin-front-kotswk.webp?v=1797280306"
+  },
+  {
+    title: "0X DEAD КОД СМЕРТІ",
+    note: "Вона в передзамовленні",
+    img: "https://www.arfa.in.ua/image/cache/catalog/8natasha/e84e14171449b6fa-500x500.jpg"
+  },
+  {
+    title: "Комбінезон",
+    note: "Розмір М",
+    img: "dance.png",
+    link: "https://novavega.shop/kombinezoni/tproduct/650255365-782501530552-new-kombnezon-z-virzom-top-art-508570-29",
+  },
+  {
+    title: "Із тіні ти вийдеш",
+    img: "https://ridna-mova.com/image/cache/catalog/fantastychni_svity/iztinityvyidesh-1500x2250.png",
+  },
+  {
+    title: "Легінси",
+    note: "Розмір М",
+    img: "bevel.png",
+    link: "https://bevelheels.com/lehinsy-z-kiltsem/3574/",
+  },
+  {
+    title:'Убе порошок',
+    img:"ube.png",
+    link:"https://www.oycha.com/shop/product/purple-ube-powder?option=348&utm_source=google&utm_medium=cpc&utm_campaign=pmax_west&gad_source=1&gad_campaignid=24617787829&gbraid=0AAAAA9XmoBOlZ5lbGDgvOz_zEi4_7qGA8&gclid=Cj0KCQiAionZBhDdARIsAF_NKo3S_nOS9oNayKEv_JQUpSyPGFc5jBZxwaUz0pY18Asecm4fnCNo2UoaAqYmEALw_wcB",
+  },
+  {
+    title:'Постільна білизна чорна',
+    img:"black.png",
+    link:"https://mirson.ua/ua/postelnoe-bele/bjaz---polutornie/komplekt-postelnogo-belya-mirson-16-9000-black-stone/?ovid=17",
+  },
+  {
+    title:'Постільна білизна зелена',
+    img:"green.png",
+    link:"https://mirson.ua/ua/postelnoe-bele/bjaz---polutornie/postelnoe-bele-byaz-carolina-18-0130/?ovid=942",
+  },
+  {
+    title:'Букнук',
+    img:"booknook.png",
+    link:"https://rozetka.com.ua/ua/605491504/p605491504/?gad_source=1&gad_campaignid=23570062962&gbraid=0AAAAAD6tbgZiwf6YMoD_u3oeLFvQMCvL_&gclid=Cj0KCQiAionZBhDdARIsAF_NKo1LVlSbZ7V105X1e5qAMOeoVUU6c_x2N-J42fnlMlcGr89Ng-eIVOsaAkFCEALw_wcB",
+  },
+
+];
+</script>
+
+<style>
+:root {
+  --bg: #e0f6df;
+  --ink: #1a461a;
+  --soft: #4f5a80;
+  --card: #ffffff;
+  --ribbon: #6fd184;
+  --ribbon-dark: #26b31f;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 400 1rem/1.5 Onest, system-ui, sans-serif;
+}
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px 64px; }
+header { padding: 56px 0 28px; }
+h1 {
+  margin: 0 0 16px;
+  font: 800 clamp(2rem, 7vw, 4rem)/1.08 Unbounded, system-ui, sans-serif;
+  letter-spacing: -.02em;
+  text-wrap: balance;
+}
+header p { margin: 0; max-width: 56ch; font-size: 1.0625rem; color: var(--soft); }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 22px; }
+
+.card {
+  position: relative;
+  display: flex; flex-direction: column;
+  background: var(--card);
+  border-radius: 16px;
+  overflow: hidden;
+}
+.pic {
+  position: relative;
+  height: 260px;
+  display: grid; place-items: center;
+  background: #fff;
+  font-size: 4.5rem; line-height: 1;
+}
+.pic img {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  padding: 16px 16px 0;
+  object-fit: contain;
+}
+.body { flex: 1; display: flex; flex-direction: column; gap: 6px; padding: 18px; }
+h2 { margin: 0; font-size: 1.1875rem; line-height: 1.3; font-weight: 700; overflow-wrap: anywhere; }
+.note { margin: 0; color: var(--soft); overflow-wrap: anywhere; }
+.price { margin: 2px 0 12px; font-weight: 500; }
+.btn {
+  display: flex; align-items: center; justify-content: center;
+  margin-top: auto; min-height: 46px; padding: 10px 16px;
+  border-radius: 10px; background: var(--ribbon); color: #fff;
+  font-weight: 700; text-decoration: none;
+}
+.btn:hover { background: var(--ribbon-dark); }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1 id="title"></h1>
+    <p id="intro"></p>
+  </header>
+  <main>
+    <div class="grid" id="grid"></div>
+  </main>
+</div>
+
+<script>
+function el(tag, cls, text) {
+  const n = document.createElement(tag);
+  if (cls) n.className = cls;
+  if (text) n.textContent = text;
+  return n;
+}
+
+document.title = TITLE;
+document.getElementById("title").textContent = TITLE;
+document.getElementById("intro").textContent = INTRO;
+
+for (const g of GIFTS) {
+  const card = el("article", "card");
+
+  const pic = el("div", "pic");
+  const emoji = el("span", "", g.emoji || "🎁");
+  emoji.setAttribute("aria-hidden", "true");
+  pic.append(emoji);
+  if (g.img) {
+    const img = el("img");
+    img.alt = "";
+    img.onload = () => emoji.remove();
+    img.onerror = () => img.remove(); 
+    img.src = g.img;
+    pic.append(img);
+  }
+
+  const body = el("div", "body");
+  body.append(el("h2", "", g.title));
+  if (g.note) body.append(el("p", "note", g.note));
+  if (g.price) body.append(el("p", "price", g.price));
+  if (g.link) {
+    const a = el("a", "btn", "Де купити");
+    a.href = g.link;
+    a.target = "_blank";
+    a.rel = "noopener";
+    a.setAttribute("aria-label", "Де купити: " + g.title);
+    body.append(a);
+  }
+
+  card.append(pic, body);
+  document.getElementById("grid").append(card);
+}
+</script>
+</body>
+</html>
